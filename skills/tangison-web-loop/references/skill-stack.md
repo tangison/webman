@@ -151,6 +151,14 @@ Run multiple independent tools because no single audit covers everything.
 - Source: `https://github.com/calm-north/seojuice-skills` (pinned in `skills-lock.json`)
 - Purpose: layered technical, on-page, content, link, and competitive SEO audit when required data exists.
 
+### SlopMonster
+
+- Source: `https://github.com/itsssssjack/slopmonster` (pinned in `skills-lock.json`)
+- Install name: `slopmonster`
+- Install: `npx skills add https://github.com/itsssssjack/slopmonster --skill slopmonster`
+- Purpose: deterministic anti-AI-slop copy checker (`python3 tools/deslop.py`), editorial rewrite discipline, and cross-model editing pass for websites, READMEs, and marketing copy.
+- Webman ownership: run `tools/deslop.py` on generated page copy (`CONTENT_PLAN.md` and rendered HTML) during `tangison-web-content` and `tangison-web-audit`, reviewing every match in context rather than gaming the score.
+
 ### Core technical CLI tools (non-skill binaries/packages)
 
 - Lighthouse (`GoogleChrome/lighthouse`), axe-core (`dequelabs/axe-core`), Pa11y (`pa11y/pa11y`), Playwright (`microsoft/playwright`), Gitleaks (`gitleaks/gitleaks`), TruffleHog (`trufflesecurity/trufflehog`), OWASP ZAP (`zaproxy/zaproxy`), and ecosystem dependency audit tools.

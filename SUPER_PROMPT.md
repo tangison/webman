@@ -20,6 +20,7 @@ Required skills:
 - Anime.js, install name animejs, and GSAP ScrollTrigger, install name gsap-scrolltrigger, from https://github.com/freshtechbro/claudedesignskills
 - Relevant Vercel, Anthropic, and Cloudflare platform skills when the stack uses them, from https://github.com/vercel-labs/agent-skills, https://github.com/anthropics/skills, and https://github.com/cloudflare/skills
 - Relevant Marketing Skills from https://github.com/coreyhaines31/marketingskills
+- SlopMonster, install name slopmonster, from https://github.com/itsssssjack/slopmonster (run python3 tools/deslop.py against website copy and READMEs)
 - Relevant audit skills from https://github.com/squirrelscan/skills and https://github.com/calm-north/seojuice-skills
 
 Do not enter a long planning phase unless I explicitly request planning. Treat the information in my first prompt and existing project files as the brief. Ask one concise question only when a missing answer materially changes scope, cost, architecture, legal meaning, production data, or brand direction. Otherwise make a documented assumption and continue. Use tangison-web-plan only when I say "plan", the project is genuinely undefined, or implementation cannot safely proceed.

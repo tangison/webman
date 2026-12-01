@@ -4,7 +4,7 @@
 
 1. **Derive before inventing:** Extract palette candidates from the client's verified vector logo, existing brand guide, or real product photography first.
 2. **Third-colour rule:** Restrict every page palette to three core roles:
-   - **Ground (60%):** primary page background (`--bg-ground`) and surface elevation (`--bg-surface`).
+   - **Ground (60%):** primary page background (`--bg-ground`) and secondary panel surface (`--bg-surface`).
    - **Ink (30%):** primary text (`--ink-primary`), secondary text (`--ink-secondary`), and hairline rules (`--border-subtle`).
    - **Accent (10% max):** one high-intent colour (`--accent`) reserved strictly for primary CTAs, active navigation markers, focus rings, or critical data highlights.
 3. **Never let accent swallow the page:** Avoid full-page accent backgrounds, multi-hue rainbow gradients, or competing secondary accents unless `BRAND.md` explicitly defines them.

@@ -135,7 +135,7 @@ Never print or paste discovered secrets into the report. Redact them and name on
 
 ### Content and visual integrity
 
-- Compare every page against approved content.
+- Compare every page against approved content, and run `slopmonster` (`python3 tools/deslop.py` from `https://github.com/itsssssjack/slopmonster`) against rendered HTML or copy drafts to flag AI phrasing, stacked punctuation, and unverified number-noun claims for human review.
 - Compare implementation tokens, typography, logos, imagery, motion, components, and the public `/brand` page against `BRAND.md`.
 - Verify exact names, numbers, contact details, dates, prices, policies, and calls to action.
 - Flag generic AI copy, fabricated proof, em dashes, repeated sentence patterns, empty superlatives, and placeholder text.

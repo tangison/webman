@@ -54,6 +54,7 @@ npx skills add https://github.com/leonxlnx/taste-skill --skill design-taste-fron
 npx skills add https://github.com/freshtechbro/claudedesignskills --skill animejs
 npx skills add https://github.com/freshtechbro/claudedesignskills --skill gsap-scrolltrigger
 npx skills add https://github.com/squirrelscan/skills --skill audit-website
+npx skills add https://github.com/itsssssjack/slopmonster --skill slopmonster
 npx skills add https://github.com/coreyhaines31/marketingskills
 npx skills add https://github.com/calm-north/seojuice-skills
 ```
@@ -84,8 +85,8 @@ When a specialized domain task is not covered by Webman or the pinned stack:
 
 After installation, record in `PROOF.md`:
 
-- installed path or plugin record;
-- installed commit SHA matching `skills-lock.json`;
-- skills visible to `npx skills list`;
-- one relevant invocation succeeds;
+- installed path or plugin record.
+- installed commit SHA matching `skills-lock.json`.
+- skills visible to `npx skills list`.
+- one relevant invocation succeeds.
 - no unexpected files, secrets, or global configuration changes occurred.
