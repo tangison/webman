@@ -133,7 +133,9 @@ Test both the immutable Vercel URL and the custom domain:
 - mobile layout and browser console;
 - no exposed secrets or source maps containing private data.
 
-Run a focused live audit after deployment. A local pass does not prove the deployed site is healthy.
+- email deliverability (`tangison-email-deliverability` for SPF, DKIM, and DMARC alignment when custom-domain mail is configured).
+
+Run a focused live audit after deployment. A local pass does not prove the deployed site is healthy. After launch sign-off, hand off to `tangison-client-handover` when delivering a Digital Foundation Pack.
 
 ## 8. Rollback
 

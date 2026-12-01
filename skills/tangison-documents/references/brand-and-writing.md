@@ -29,9 +29,9 @@ Signal Teal works best as a precise accent: short rules, price figures, small la
 ### Banking
 
 - Banking values are intentionally excluded from this public skill repository.
-- Read them only from an approved private source supplied for the current task, such as `.tangison-private/banking.private.md`, a secure secret store, or direct user input.
+- Read them only from an approved private source supplied for the current task, such as `.tangison-private/banking.private.md` (see [banking.example.md](banking.example.md) for the expected structure), a secure secret store, or direct user input.
 - Never place banking values in source control, logs, prompts, screenshots, fixtures, examples, or public output that does not require them.
-- Verify every digit against the private source immediately before rendering.
+- Verify every digit against the private source immediately before rendering. Confirm payee identity matches the legal account holder (`TANGISON TECHNOLOGIES CC`) and carry the Studio trading-identity disclosure when issued by Studio.
 - If no approved private source is available, pause the payment section and request it. Never reconstruct banking values from memory.
 
 Include banking only in quotations, proforma invoices, invoices, receipts, and statements of work when payment is relevant. Do not include it in proposals, letters, reports, certificates, NDAs, or general contracts unless the user explicitly asks.

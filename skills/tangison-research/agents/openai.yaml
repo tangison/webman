@@ -1,0 +1,11 @@
+interface:
+  display_name: Tangison Research
+  short_description: Cited primary-source deep research and auditable repo reproduction
+  default_prompt: Use $tangison-research to run either cited General Research or auditable Repo Reproduction.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

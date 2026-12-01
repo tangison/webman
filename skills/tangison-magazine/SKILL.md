@@ -47,11 +47,10 @@ Prefer this for highly visual company profiles, brochures, brand books, portfoli
 
 Prefer this for long annual reports, dense reports, long-form editorial writing, exact tables, charts, searchable text, formal contents pages, accessibility, or documents likely to receive frequent copy revisions.
 
-- Use a deterministic document or design tool with real text flow.
-- HTML and CSS are optional, not the default. Use them only when they materially simplify the intended layout and can be rendered exactly.
-- Do not force every page through one HTML template.
+- Use a deterministic document or design tool with real text flow (including semantic HTML/CSS rendered via headless Chrome / Puppeteer at `scale=1.0`, `210:297` A4 portrait geometry, 300 DPI pre-cropped 3 mm bleed photography, true SVG logos, and locked CSS custom-property tokens when code-based composition fits).
+- Do not force every page through one identical HTML template.
 - Use proper page templates, grids, master-page elements, folios, image frames, and text styles.
-- Render every page to images for visual inspection before delivery.
+- Render every page to images for visual inspection (or run `skills/tangison-documents/scripts/preflight_pdf.py`) before delivery.
 
 ### Mode C: hybrid
 

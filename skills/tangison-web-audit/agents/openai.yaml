@@ -1,0 +1,11 @@
+interface:
+  display_name: Tangison Web Audit
+  short_description: Measured quality, security, a11y, SEO, design, and complexity audits
+  default_prompt: Use $tangison-web-audit to run an evidence-led technical, visual, and complexity audit with root-cause fixes and re-verification.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

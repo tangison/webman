@@ -1,0 +1,11 @@
+interface:
+  display_name: Tangison Web Experience
+  short_description: Design tokens, interactions, feature checklists, and abuse-proofing
+  default_prompt: Use $tangison-web-experience to define theme tokens, interface rules, signature motion, site features, and abuse protections aligned with BRAND.md.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

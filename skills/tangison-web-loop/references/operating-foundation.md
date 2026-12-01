@@ -57,11 +57,11 @@ Defaults:
 
 ## Proof contract
 
-Maintain `PROOF.md`:
+Maintain `PROOF.md` using Webman's standard 8-column format:
 
-`Phase | Action | Target | Tool or method | Version | Result | Evidence | Timestamp | Status`
+`Phase | Action | Target | Command or method | Result | Evidence path or URL | Timestamp | Status`
 
-Use `PASS`, `FAIL`, `BLOCKED`, or `ACCEPTED RISK`. Evidence must be reproducible where practical. Redact secrets and private customer data.
+Record exact tool/version details in the `Command or method` or `Result` column. Use `PASS`, `FAIL`, `BLOCKED`, or `ACCEPTED RISK` in `Status`. Evidence must be reproducible where practical. Redact secrets and private customer data.
 
 ## Completion language
 

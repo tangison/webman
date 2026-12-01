@@ -1,0 +1,11 @@
+interface:
+  display_name: Tangison Gauntlet Loop
+  short_description: Blind-critic iteration prompt generator with named reference bars
+  default_prompt: Use $tangison-gauntlet-loop to turn an objective or plan into a blind-critic autopilot system prompt.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

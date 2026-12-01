@@ -1,0 +1,11 @@
+interface:
+  display_name: Tangison Flyer
+  short_description: 4:5 promotional flyers, social ads, and brand-safe visual prompts
+  default_prompt: Use $tangison-flyer to design a conversion-focused promotional flyer with authentic brand assets and verified copy.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,3 +1,7 @@
 .tangison-private/
 **/banking.private.md
 **/*.secret.md
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/

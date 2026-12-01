@@ -1,0 +1,4 @@
+# Runtime dependencies for skills/tangison-documents/scripts/preflight_pdf.py
+# Also requires system package: poppler-utils (provides pdftoppm)
+Pillow>=10.0.0
+pypdf>=4.0.0

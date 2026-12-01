@@ -94,8 +94,8 @@ Do not auto-write fake alt text. Request a real description when meaning is uncl
 ### Performance
 
 - Run Lighthouse performance audits against stable builds.
-- Record LCP, CLS, INP or TBT where applicable, speed index, total blocking time, and transfer size.
-- Inspect oversized images, font loading, render-blocking assets, third-party scripts, hydration, re-renders, caching, and layout shifts.
+- Record LCP (`< 2.5s`), CLS (`< 0.1`), INP (`< 200ms`) or TBT where applicable, speed index, total blocking time, and initial mobile transfer size (targeting `< 500 KB` initial transfer on mobile).
+- Inspect oversized images, font loading (`font-display: swap`), render-blocking assets, third-party scripts, hydration, re-renders, caching headers, and layout shifts.
 - Use framework bundle analysis when it applies.
 
 ### SEO and discoverability
@@ -120,16 +120,16 @@ Do not manufacture keyword scores, backlink data, rankings, or traffic figures w
 
 Never print or paste discovered secrets into the report. Redact them and name only the affected location.
 
-### Code quality and weight
+### Code quality and weight (separate Complexity Pass)
 
 - Run the project type checker and linter.
 - Run `depcheck` or the ecosystem equivalent when suitable.
-- Scan for dead code, redundant wrappers, duplicate logic, unused flags, speculative abstractions, and dependencies replaced by native platform features.
-- Keep correctness, security, and accessibility findings separate from simplification findings.
+- Run the Complexity Audit pass separately from quality/security/correctness findings (using Ponytail `ponytail-audit`), tagging candidates as `delete` (dead code), `stdlib` (standard library alternative), `native` (platform feature), `yagni` (single-use abstraction), or `shrink` (fewer lines). Keep correctness, security, and accessibility findings in their own section and never blend the two reports.
 
 ### Responsive design and theming
 
-- Inspect at 320, 375, 390, 768, 1024, 1280, and 1440 CSS pixels.
+- Inspect at `320, 375, 390, 414, 768, 1024, 1280, and 1440 CSS pixels`.
+- Verify `tangison-web-experience` site features (skip link, modal focus traps, cookie consent blocking, print stylesheet, abuse-limit HTTP `400`/`413`/`429` tests) alongside responsive layout and theme token consistency.
 - Check overflow, wrapping, tap targets, sticky elements, navigation, tables, media crops, text scaling, and orientation changes.
 - Check design tokens, hard-coded colours, theme switching, contrast in every theme, and system preference behaviour.
 

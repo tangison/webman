@@ -1,0 +1,11 @@
+interface:
+  display_name: Tangison Web Deploy
+  short_description: GitHub, Vercel, DNS, TLS, live verification, and rollback
+  default_prompt: Use $tangison-web-deploy to deploy an audited commit safely through GitHub and Vercel and verify the live site.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
