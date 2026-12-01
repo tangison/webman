@@ -1,0 +1,11 @@
+interface:
+  display_name: Tangison Web Plan
+  short_description: Read-only discovery, architecture, route matrix, and BRAND.md planning
+  default_prompt: Use $tangison-web-plan to produce PRODUCT.md, BRAND.md, and BUILD_PLAN.md when planning is requested or blocking.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

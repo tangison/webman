@@ -1,0 +1,11 @@
+interface:
+  display_name: Tangison Brand & Photo Studio
+  short_description: Logo cleanup, brand asset packs, photo contact sheets, and JSON restyle prompts
+  default_prompt: Use $tangison-brand-photo-studio to clean a client logo, build a brand asset pack, and prepare batched photo restyle prompts.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

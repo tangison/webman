@@ -1,0 +1,11 @@
+interface:
+  display_name: Tangison Web Content
+  short_description: Evidence-led web copywriting, conversion frameworks, and SEO metadata
+  default_prompt: Use $tangison-web-content to write verified, conversion-focused website copy, metadata, and interface states in CONTENT_PLAN.md.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,11 @@
+interface:
+  display_name: Tangison Email Deliverability
+  short_description: SPF, DKIM, DMARC alignment, Brevo/Workspace/Cloudflare mail setup
+  default_prompt: Use $tangison-email-deliverability to audit or configure custom-domain email authentication and inbox placement.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

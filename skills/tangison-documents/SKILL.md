@@ -35,7 +35,7 @@ Iterate autonomously through `inspect, plan, create, render, inspect visually, c
 5. Read [references/brand-and-writing.md](references/brand-and-writing.md) for Tangison defaults, adaptive client branding, private-value handling, and copy rules.
 6. Write a page plan before building: give each page one job, a dominant idea, a layout family, and an explicit logo treatment.
 7. Generate the PDF using flow-based body content and page-level drawing only for backgrounds, watermarks, folios, crop marks, and recurring motifs.
-8. Run `python3 scripts/preflight_pdf.py OUTPUT.pdf --render-dir RENDERS`.
+8. Run `python3 <skill-dir>/scripts/preflight_pdf.py OUTPUT.pdf --render-dir RENDERS` (from the repository root: `python3 skills/tangison-documents/scripts/preflight_pdf.py OUTPUT.pdf --render-dir RENDERS`). Requires `Pillow`, `pypdf`, and `poppler-utils` (`pdftoppm`).
 9. Inspect every rendered page at readable size. Check edges, tables, logos, watermarks, text density, hierarchy, page breaks, and print economy.
 10. Revise until all quality gates pass. Deliver only the final PDF and, when useful, a contact-sheet preview.
 
@@ -90,18 +90,20 @@ Do not add a cover automatically.
 - Use horizontal rules sparingly. Avoid excessive boxes, pills, cards, and alternating grey bands.
 - Financial tables prioritize scanning and arithmetic. Editorial pages prioritize hierarchy and rhythm.
 
-## Tangison defaults
+## Tangison defaults and entity routing
 
-Use Tangison branding only when the document is from Tangison Studio. When designing for a client, the client brand leads and Tangison credit is omitted unless requested.
+Use Tangison branding only when the document is issued by a Tangison entity. When designing for a client, the client brand leads and Tangison credit is omitted unless requested.
 
-- Poppins typography.
-- Charcoal `#2C2C2C`, white, warm bone `#F6F4EF`, Signal Teal `#2CB5B4`.
-- Teal is an accent, not a large background or body-text colour.
-- Body text remains charcoal or mid-grey.
-- Default signatory: `Tangi` / `Tangison Studio`.
-- Include banking details only where payment is contextually required.
+| Entity | Use for | Key details | Fine print / identity |
+|---|---|---|---|
+| **Tangison Technologies CC** (legal issuer) | Letters, NDAs, contracts, business plans, formal reports, policy manuals, certificates | Reg. CC/2026/10147 (incorp. 20 Aug 2026); 47 Corner Dr. Frans Indongo St. & John Meinert St., Windhoek West; PO Box 1662, Windhoek; `info@tangison.com` | Include registration number on legal/formal documents |
+| **Tangison Studio** (trading identity) | Quotations, invoices, proposals, client web/creative documents | Trading identity operating under Tangison Technologies CC (Reg. CC/2026/10147); `studio@tangison.com`, `+264 85 341 1522`, `studio.tangison.com` | Never present Studio as a separate registered entity; print-ready defaults: Charcoal `#2C2C2C`, white, warm bone `#F6F4EF`, Signal Teal `#2CB5B4` accent, Poppins (or Cabinet Grotesk / Satoshi / JetBrains Mono for Studio digital/editorial brand docs) |
+| **Tangison Labs** (applied R&D) | R&D proposals and technical briefs | Ground `#FAFAF8`, ink `#1A1A1A`, muted `#6B6860`, Rust `#C4562A` primary + Signal Teal `#2CB5B4` secondary, Satoshi + Cabinet Grotesk + JetBrains Mono, `0px` corner radius | Carry the same Tangison Technologies CC registration disclosure |
 
-Exact contact defaults and the secure banking-value protocol live in [references/brand-and-writing.md](references/brand-and-writing.md). Banking values must come from an approved private source for the current task.
+- Default signatory: `Tangi` / `Tangison Studio` (or Parent Entity line for Technologies legal documents).
+- Include banking details only where payment is contextually required (quotations, proforma invoices, invoices, receipts, paid SOWs).
+
+Exact contact defaults, a template structure ([references/banking.example.md](references/banking.example.md)), and the secure banking-value protocol live in [references/brand-and-writing.md](references/brand-and-writing.md). Banking values must come from an approved private source for the current task (such as `.tangison-private/banking.private.md`). Never store live bank account numbers in Git.
 
 ## Document-specific routing
 
@@ -117,7 +119,7 @@ If the user asks for a client-branded document, derive the palette from verified
 - Separate facts, assumptions, estimates, and recommendations visibly.
 - Add a short contextual note beside estimates; do not litter every number with a generic “tip” box.
 - Use bullets only where scanning matters. Use prose for argument and context.
-- Avoid repeated sentence shapes, generic section headings, and excessive em dashes.
+- Avoid repeated sentence shapes, generic section headings, and em dashes (zero em dashes).
 - Preserve the user's tone and form of address.
 
 ## Financial and legal integrity

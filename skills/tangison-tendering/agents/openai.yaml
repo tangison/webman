@@ -1,0 +1,11 @@
+interface:
+  display_name: Tangison Tendering
+  short_description: Compliant, evidence-led tenders, RFPs, RFQs, and bid packs
+  default_prompt: Use $tangison-tendering to analyse a procurement package, build a compliance matrix, verify evidence, and prepare an evaluator-ready tender submission.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -13,7 +13,7 @@ This skill is harness-neutral. Use the current agent’s repository, filesystem,
 
 Iterate through `inspect, define the next bounded outcome, implement the smallest complete slice, run checks, render, critique, debug root causes, re-run checks, record`. Work route by route and journey by journey. Continue until acceptance criteria pass, three cycles show no improvement, ten cycles run, or external authority is required.
 
-Before editing, read available `PRODUCT.md`, `BRAND.md`, `BUILD_PLAN.md`, `CONTENT_PLAN.md`, supplied brand assets, and the current codebase. If a Webman file is absent, create the minimum working version from verified context and continue. Ask one concise question only when a missing decision materially changes the build.
+Before editing, read available `PRODUCT.md`, `BRAND.md`, `BUILD_PLAN.md`, `CONTENT_PLAN.md`, supplied brand assets, and the current codebase. Consult `tangison-web-experience` for palette mode (`mono` vs `accent`), design tokens, 20 interface rules, signature motion selection, full site-feature checklist, and abuse-proofing limits. If a Webman file is absent, create the minimum working version from verified context and continue. Ask one concise question only when a missing decision materially changes the build.
 
 ## 1. Confirm the build contract
 
@@ -215,11 +215,11 @@ Use this order:
 11. Run Hallmark structural review and Impeccable critique against representative desktop and mobile renders.
 12. Verify the build before audit.
 
-Use Superpowers from `https://github.com/obra/superpowers` as the engineering-process owner. Use brainstorming only when requirements are ambiguous, test-driven development for non-trivial behaviour, systematic-debugging for every bug, failed test, broken build, performance regression, or unexpected result, code review before release, and verification-before-completion before every completion claim. Use Ponytail from `https://github.com/dietrichgebert/ponytail` to constrain dependencies and speculative abstraction. Record which workflow ran and its proof.
+Use Superpowers from `https://github.com/obra/superpowers` as the engineering-process owner. Use brainstorming only when requirements are ambiguous, test-driven development for non-trivial behaviour, systematic-debugging for every bug, failed test, broken build, performance regression, or unexpected result, code review before release, and verification-before-completion before every completion claim. Use Ponytail from `https://github.com/dietrichgebert/ponytail` to constrain dependencies and speculative abstraction. For React/Next.js projects, consult `vercel-react-best-practices` and `web-design-guidelines` from `https://github.com/vercel-labs/agent-skills`. Record which workflow ran and its proof.
 
 Prefer the platform, standard library, and installed dependencies. Add a dependency only when it materially reduces risk or complexity. Do not create speculative abstractions or scaffolding for imagined future features.
 
-Apply `full-output-enforcement` from `https://github.com/leonxlnx/taste-skill`. Deliver every requested route, component, state, file, and test completely. Do not leave TODOs, omitted code, placeholder comments, dead controls, skeleton-only implementations, or prose claiming that the remainder follows the same pattern.
+Apply Webman's built-in full-output enforcement rules: lock the required scope count (routes, components, states, files, tests) before coding and deliver every item completely. Never leave `TODO`s, omitted code, placeholder comments, `...` stubs, dead controls, skeleton-only implementations, or prose claiming that the remainder follows the same pattern. Maintain initial mobile page transfer under `500 KB` where feasible without cutting required sections or content.
 
 ## 8. Motion and scroll system
 
@@ -260,7 +260,7 @@ Ponytail chooses the smallest runtime. Use one primary motion engine unless a me
 
 Test at minimum:
 
-- 320, 375, 390, 768, 1024, 1280, and 1440 CSS pixels;
+- `320, 375, 390, 414, 768, 1024, 1280, and 1440 CSS pixels`;
 - keyboard-only navigation;
 - 200 percent browser zoom;
 - increased text size;

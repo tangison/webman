@@ -115,7 +115,7 @@ Create `BRAND.md` with:
 - examples of correct and incorrect application;
 - source and approval status for every identity decision.
 
-Plan a `/brand` route containing the approved public expression of the identity. In explicitly requested demo mode it remains unlocked alongside the approved home experience. Exclude confidential internal rules from the public page.
+Plan a `/brand` route containing the approved public expression of the identity. It is mandatory for new builds, full redesigns, and explicit client demos (where it remains unlocked alongside the approved home experience). For targeted repairs or isolated feature additions on an existing website, omit `/brand` unless requested and record the reason in `BUILD_PLAN.md`. Exclude confidential internal rules from the public page.
 
 ## Architecture
 
@@ -145,7 +145,7 @@ Do not perform these actions during planning.
 
 ## Quality targets
 
-Set project-specific gates for build, types, lint, tests, critical journeys, responsive layouts, WCAG 2.2 AA, SEO crawlability, content accuracy, security, Core Web Vitals, demo indexing, deployment, and rollback. Do not create one fake universal score.
+Set project-specific gates for build, types, lint, tests, critical journeys, responsive layouts (`320, 375, 390, 414, 768, 1024, 1280, and 1440 CSS pixels`), mobile initial transfer budget (`< 500 KB` target), WCAG 2.2 AA, SEO crawlability, content accuracy, security, Core Web Vitals, demo indexing, deployment, and rollback. Do not create one fake universal score.
 
 ## Required outputs
 

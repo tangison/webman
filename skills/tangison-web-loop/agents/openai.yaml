@@ -1,0 +1,11 @@
+interface:
+  display_name: Tangison Web Loop
+  short_description: End-to-end website workflow router and PROOF.md orchestrator
+  default_prompt: Use $tangison-web-loop to inspect capabilities, bootstrap verified skills, and drive a complete website project from brief to live verification.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

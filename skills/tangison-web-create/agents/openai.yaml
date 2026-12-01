@@ -1,0 +1,11 @@
+interface:
+  display_name: Tangison Web Create
+  short_description: Complete full-stack website implementation, routes, states, and media
+  default_prompt: Use $tangison-web-create to implement every approved route, operational state, media asset, and verification check completely.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
