@@ -5,7 +5,7 @@ description: Turn a client's raw logo file and raw premises or product photos in
 
 # Tangison Brand and Photo Studio
 
-Inputs required: client name, raw logo file, raw premises/product photos, and brand context (industry, audience, town). Derive colours directly from the supplied logo or brand guide; never invent colours absent from the source artwork.
+Inputs required: client name, raw logo file, raw premises or product photos, and brand context (industry, audience, town). Derive colours directly from the supplied logo or brand guide. Never invent colours absent from the source artwork.
 
 ## 1. Logo intake and cleanup
 
@@ -34,9 +34,9 @@ If multiple logo versions appeared in conversation, confirm which file is author
 Produce one JSON prompt object per contact sheet with consistent keys:
 
 - `output`: instruct the image model to return a single combined contact sheet matching the source grid layout (never separate unaligned images).
-- `brand_assets.logo_usage`: mandate pixel-exact placement of the supplied logo only where needed; explicitly forbid redrawing or reinterpreting the mark.
-- `global_style`: photorealistic editorial lighting; explicit exclusions (no illustration style, warped hands/faces, extra limbs, staged stock poses, or plastic skin).
-- `panels`: per-panel edits and whether people appear; describe requested local representation plainly and respectfully without naming real individuals.
+- `brand_assets.logo_usage`: mandate pixel-exact placement of the supplied logo only where needed. Explicitly forbid redrawing or reinterpreting the mark.
+- `global_style`: photorealistic editorial lighting with explicit exclusions (no illustration style, warped hands/faces, extra limbs, staged stock poses, or plastic skin).
+- `panels`: per-panel edits and whether people appear. Describe requested local representation plainly and respectfully without naming real individuals.
 - `copy_pattern`: optional headline, subtext, and CTA (`N$`, `+264` context) **only** for social/flyer channels. Keep website photos completely free of baked-in text, phone numbers, or domains.
 - `negative_instructions`: explicitly block logo reinvention and unintended people appearing in empty-room shots.
 

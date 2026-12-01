@@ -5,7 +5,7 @@ description: Build, research, write, review, structure, price, format, and QC pr
 
 # Tangison Tendering
 
-A tender is not simply a document. It is a compliance, evidence, technical, legal, commercial, and persuasion exercise.
+A tender is a compliance, technical, legal, and commercial submission evaluated strictly against the buyer's specification.
 
 The objective is to produce a submission that is accurate, compliant, credible, evidence-led, commercially sound, easy to evaluate, and professionally presented.
 

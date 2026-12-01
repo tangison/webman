@@ -3,9 +3,9 @@
 Apply all 20 rules unless the active `mono` mode or `BRAND.md` explicitly overrides one (record any override in `PROOF.md`).
 
 1. **One visual idea per project:** State the visual metaphor in one sentence before writing CSS.
-2. **Real hierarchy over box-packing:** Separate sections with whitespace, scale, and alignment before adding borders or cards.
+2. **Real hierarchy over box-packing:** Separate sections with whitespace and typographic scale before adding borders or cards.
 3. **Strict token discipline:** No raw hex values, magic pixel spacing, or ad-hoc border radii in component files; read every value from design tokens.
-4. **Honour shape language:** If the brief specifies square corners, enforce `--radius: 0px` everywhere, including third-party widgets, inputs, modals, and toasts.
+4. **Honour shape language:** If the brief specifies square corners, enforce `--radius: 0px` everywhere, including third-party widgets, inputs, modals, floating bars, and toasts.
 5. **Maximum two font families (plus optional mono):** Pair one expressive display or brand face with one high-legibility text face; load via `font-display: swap`.
 6. **Readable measure:** Cap long-form prose columns at 58 to 72 characters (`max-width: 65ch`) so lines scan comfortably.
 7. **Baseline rhythm and 4/8px spacing grid:** Keep vertical section rhythm and internal component padding on consistent multiples of 4px or 8px.
@@ -19,6 +19,6 @@ Apply all 20 rules unless the active `mono` mode or `BRAND.md` explicitly overri
 15. **Touch-ready hit areas:** Size interactive targets to at least `44 x 44 CSS pixels` on touch breakpoints (`320px` to `768px`).
 16. **Complete async states:** Design and wire idle, loading, empty, no-results, success, validation error, server error, and offline/retry states for every dynamic surface.
 17. **Honest tables and data views:** Align numbers `tabular-nums`, keep headers sticky or repeatable, and avoid horizontal clipping at 320px.
-18. **Restrained surface elevation:** Use crisp 1px borders or subtle tonal shifts instead of heavy drop shadows.
+18. **Restrained surface depth:** Use crisp 1px borders or subtle tonal shifts instead of heavy drop shadows.
 19. **No dead or deceptive controls:** Never ship `#` links, disabled buttons without explanation, or controls that mimic interactivity while doing nothing.
 20. **Verify rendered pixels, not code:** Inspect real screenshots at `320, 375, 390, 414, 768, 1024, 1280, and 1440 px` before calling layout complete.

@@ -97,6 +97,6 @@ Create page files only for real routes. Each contains route, audience, status, C
 
 Statuses are `BLOCKED`, `DRAFT`, `FACT CHECK`, `CLIENT REVIEW`, `APPROVED`, `IMPLEMENTED`, and `CHANGED IN BUILD`.
 
-Content is ready when required routes are covered, facts are verified or marked, AI filler and em dashes are removed, metadata is unique, CTAs describe real actions, images are planned, copy fits the intended interface, and approval status is explicit.
+Content is ready when required routes are covered, facts are verified or marked, AI filler and em dashes are removed (run `python3 tools/deslop.py` from `https://github.com/itsssssjack/slopmonster` when installed and review matches in context), metadata is unique, CTAs describe real actions, images are planned, copy fits the intended interface, and approval status is explicit.
 
 Hand approved copy to `tangison-web-create` and `tangison-web-experience`, audit targets to `tangison-web-audit`, and canonical and indexing requirements to `tangison-web-deploy`.

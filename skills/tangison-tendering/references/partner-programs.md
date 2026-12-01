@@ -6,7 +6,7 @@ Reference note for IT supply, cloud, AI, and ERP tender evaluation. Entry costs 
 
 - **Google Cloud Partner Advantage (Member Level):** `$0` (`cloud.google.com/partners`). Portal access, collateral, training paths, and Workspace/GCP resale via regional distributors.
 - **OpenAI Partner Network:** `$0` (`partners.openai.com`). Official partner track for consulting firms and integrators deploying ChatGPT Enterprise and OpenAI API solutions.
-- **Anthropic Partner Network:** `$0` (`claude.com/partners`; proctored exams optional/separate). Enablement for enterprise Claude workflows, agents, and MCP integrations.
+- **Anthropic Partner Network:** `$0` (`claude.com/partners`; proctored exams optional). Enablement for enterprise Claude workflows, agents, and MCP integrations.
 - **AWS Partner Network (Registered Stage):** `$0` (`partnercentral.awspartner.com`). Partner Central access, training, and migration deal registration.
 
 ## 2. Hardware and Infrastructure Vendors (Free Entry)
@@ -18,7 +18,7 @@ Reference note for IT supply, cloud, AI, and ERP tender evaluation. Entry costs 
 
 ## 3. ERP and Business Applications (Free vs Paid Tiers)
 
-- **Acumatica Partner Program:** `$0` (`acumatica.com/partners`). Free membership after technical vetting/interview; includes internal-use and demo licenses.
-- **SAP PartnerEdge Open Ecosystem:** `$0` (`partneredge.sap.com`). Free entry track for prototypes and SAP BTP enablement; full PartnerEdge carries an annual fee (verify current EUR pricing on portal).
-- **Oracle PartnerNetwork (OPN) / NetSuite:** Paid (`$500+/year` for standard OPN; verify current NetSuite SDN pricing). Avoid direct enrollment unless backed by a confirmed, margin-positive contract.
-- **Odoo:** Community edition implementation requires no partner fee; official Ready Partner status carries an annual package fee (verify current pricing before quoting).
+- **Acumatica Partner Program:** `$0` (`acumatica.com/partners`). Free membership after technical vetting/interview, including internal-use and demo licenses.
+- **SAP PartnerEdge Open Ecosystem:** `$0` (`partneredge.sap.com`). Free entry track for prototypes and SAP BTP enablement. Full PartnerEdge carries an annual fee (verify current EUR pricing on portal).
+- **Oracle PartnerNetwork (OPN) / NetSuite:** Paid (`$500+/year` for standard OPN. Verify current NetSuite SDN pricing). Avoid direct enrollment unless backed by a confirmed, margin-positive contract.
+- **Odoo:** Community edition implementation requires no partner fee. Official Ready Partner status carries an annual package fee (verify current pricing before quoting).

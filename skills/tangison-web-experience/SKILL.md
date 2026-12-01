@@ -5,7 +5,7 @@ description: Design-and-experience layer for Tangison and client websites. Cover
 
 # Tangison Web Experience
 
-This skill defines how a website looks, moves, and defends itself. It does not write copy (`tangison-web-content`), deploy (`tangison-web-deploy`), or run the release audit (`tangison-web-audit`). It supplies tokens, interaction patterns, feature requirements, and abuse limits to `tangison-web-create` and hands verification targets to `tangison-web-audit`.
+This skill defines visual tokens, motion behaviour, and abuse protections for a website. It does not write copy (`tangison-web-content`), deploy (`tangison-web-deploy`), or run the release audit (`tangison-web-audit`). It supplies design tokens, interaction patterns, feature requirements, and rate limits to `tangison-web-create` and hands verification targets to `tangison-web-audit`.
 
 ## Pipeline placement and ownership
 
@@ -30,13 +30,13 @@ Read the owner's brief and `BRAND.md` first, then choose one mode and log it in 
 
 If the owner has not chosen an accent colour, implement `mono` first, wire `--accent` as a single CSS custom property, and present two or three candidate accents side by side with measured WCAG AA contrast ratios before applying any colour to the live build.
 
-Every build uses semantic design tokens for colour, typography, spacing, radii, borders, and elevation. A theme change must be a token change, never a manual find-and-replace.
+Every build uses semantic design tokens for colour, typography, spacing, border radii, borders, and surface depth. A theme change must be a token change, never a manual find-and-replace.
 
 ## Step 2: Apply the design rules
 
 Read [references/design-rules.md](references/design-rules.md) and apply all 20 rules. Where a rule collides with `mono` mode (such as neutral tinting) or an explicit `BRAND.md` rule, `BRAND.md` and the active mode win; record each collision in `PROOF.md`.
 
-Shape language is a brief-level decision. If the brief specifies square geometry, set `--radius: 0px` across every component, including buttons, inputs, cards, modals, floating bars, toasts, and canvas-rendered UI. Check UI library defaults explicitly so rounded corners do not leak back in.
+Shape language is a brief-level decision. If the brief specifies square geometry, set `--radius: 0px` across every component, including buttons, inputs, cards, modals, floating bars, and canvas-rendered UI. Check UI library defaults explicitly so rounded corners do not leak back in.
 
 ## Step 3: Choose signature interactions
 
